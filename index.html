@@ -1,0 +1,337 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>✧ Trollhunters ✧</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- MENÚ -->
+
+    <header>
+        <nav>
+            <div class="logo">
+                ✧ TROLLHUNTERS
+            </div>
+
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#historia">Historia</a></li>
+                <li><a href="#personajes">Personajes</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- PORTADA -->
+
+        <section class="hero" id="inicio">
+
+            <p class="tag">
+                ✦ TALES OF ARCADIA ✦
+            </p>
+
+            <h1>TROLLHUNTERS</h1>
+
+            <p class="descripcion">
+                Un mundo lleno de magia, amistad
+                y aventuras extraordinarias.
+            </p>
+
+            <a href="#personajes" class="boton">
+                Explorar el mundo
+            </a>
+
+        </section>
+
+        <!-- PERSONAJES -->
+
+        <section class="personajes" id="personajes">
+
+            <h2>✧ Nuestros héroes ✧</h2>
+
+            <div class="contenedor-tarjetas">
+
+                <!-- JIM -->
+
+                <article class="tarjeta">
+
+                    <div class="icono jim">✦</div>
+
+                    <h3>Jim</h3>
+
+                    <img src="imagenes/jim.png.jpg"
+                         class="foto-personaje"
+                         alt="Jim">
+
+                </article>
+
+                <!-- CLAIRE -->
+
+                <article class="tarjeta">
+
+                    <div class="icono claire">☾</div>
+
+                    <h3>Claire</h3>
+
+                    <img src="imagenes/clara.jpg"
+                         class="foto-personaje"
+                         alt="Claire">
+
+                </article>
+
+                <!-- TOBY -->
+
+                <article class="tarjeta">
+
+                    <div class="icono toby">✧</div>
+
+                    <h3>Toby</h3>
+
+                    <img src="imagenes/toby.png"
+                         class="foto-personaje"
+                         alt="Toby">
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- HISTORIA -->
+
+        <section class="historia" id="historia">
+
+            <h2>✧ Nuestra historia ✧</h2>
+
+            <p>
+                Jim Lake descubre un amuleto mágico
+                que cambia su vida para siempre.
+
+                Junto a sus amigos Claire y Toby,
+                vivirá increíbles aventuras para
+                proteger el mundo de los humanos
+                y los trolls.
+            </p>
+
+        </section>
+
+
+
+
+
+
+
+<!-- ✧ CURIOSIDADES ✧ -->
+
+<section class="curiosidades" id="curiosidades">
+
+    <h2>✧ Curiosidades mágicas ✧</h2>
+
+    <p id="dato-curioso">
+        ¡Descubre los secretos de Trollhunters!
+    </p>
+
+    <button class="boton-curiosidad"
+            onclick="mostrarCuriosidad()">
+        ✦ Descubrir curiosidad
+    </button>
+
+</section>
+
+
+
+
+
+
+
+
+
+
+</main>
+
+    <!-- PIE DE PÁGINA -->
+
+    <footer>
+        <p>✧ Trollhunters · Tales of Arcadia ✧</p>
+    </footer>
+
+    <!-- ESTRELLAS FLOTANTES -->
+
+    <div class="estrellas" aria-hidden="true">
+        <span>✦</span>
+        <span>✧</span>
+        <span>✦</span>
+        <span>✧</span>
+        <span>✦</span>
+        <span>✧</span>
+    </div>
+
+    <!-- MÚSICA -->
+
+    <audio id="musica"
+           src="musica/Trollhunters Theme.mp3"
+           loop>
+    </audio>
+
+    <button id="boton-musica"
+            onclick="controlarMusica()">
+        ♫ Activar música
+    </button>
+
+    <script>
+        const musica = document.getElementById("musica");
+        const boton = document.getElementById("boton-musica");
+
+        musica.volume = 0.3;
+
+        async function controlarMusica() {
+            if (musica.paused) {
+                try {
+                    await musica.play();
+                    boton.textContent = "Ⅱ Pausar música";
+                } catch {
+                    alert("Revisa el archivo Trollhunters Theme.mp3");
+                }
+            } else {
+                musica.pause();
+                boton.textContent = "♫ Activar música";
+            }
+        }
+    </script>
+
+
+
+
+
+
+
+
+
+
+<script>
+const descripciones = [
+    "Jim Lake Jr. es un chico valiente y amable que descubre un amuleto mágico y se convierte en el primer cazador de trolls humano.",
+
+    "Claire Nuñez es una chica inteligente y valiente que utiliza la magia de las sombras para proteger a sus amigos.",
+
+    "Toby Domzalski es el mejor amigo de Jim. Es divertido, leal y siempre ayuda a sus amigos."
+];
+
+document.querySelectorAll(".tarjeta").forEach((tarjeta, i) => {
+
+    const texto = document.createElement("p");
+
+    texto.className = "info-personaje";
+    texto.textContent = descripciones[i];
+    texto.hidden = true;
+
+    tarjeta.appendChild(texto);
+
+    tarjeta.addEventListener("click", () => {
+        texto.hidden = !texto.hidden;
+    });
+
+});
+</script>
+
+
+
+
+
+
+
+<script>
+
+const curiosidades = [
+    "Jim es el primer cazador de trolls humano.",
+
+    "Trollhunters fue creada por Guillermo del Toro.",
+
+    "Claire utiliza un bastón que le permite crear portales.",
+
+    "Blinky tiene seis ojos y cuatro brazos.",
+
+    "Trollhunters forma parte de la saga Tales of Arcadia.",
+
+    "El Mercado Troll se encuentra debajo de Arcadia.",
+
+    "Aaarrrgghh!!! es uno de los mejores amigos de Toby."
+];
+
+let numeroCuriosidad = 0;
+
+function mostrarCuriosidad() {
+
+    document.getElementById("dato-curioso").textContent =
+        curiosidades[numeroCuriosidad];
+
+    numeroCuriosidad =
+        (numeroCuriosidad + 1) % curiosidades.length;
+
+}
+
+</script>
+
+
+
+
+
+
+
+<script>
+
+
+
+
+
+</script>
+
+
+
+
+
+<button id="boton-tema" onclick="cambiarTema()">
+    ☾ Modo oscuro
+</button>
+
+<script>
+function cambiarTema() {
+    document.body.classList.toggle("modo-oscuro");
+
+    document.getElementById("boton-tema").textContent =
+        document.body.classList.contains("modo-oscuro")
+        ? "☀ Modo claro"
+        : "☾ Modo oscuro";
+}
+</script>
+
+
+</body>
+
+
+
+
+<!-- ✧ PANTALLA DE BIENVENIDA ✧ -->
+
+<div id="bienvenida-arcadia">
+
+    <div class="bienvenida-estrella">✦</div>
+
+    <h1>Bienvenido a Arcadia</h1>
+
+    <p>La magia está por comenzar...</p>
+
+    <div class="bienvenida-barra"></div>
+
+</div>
+
+</html>

@@ -1,0 +1,656 @@
+
+/* ✧ TROLLHUNTERS CELESTIAL AESTHETIC ✧ */
+
+/* CONFIGURACIÓN GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f7faff;
+    font-family: Arial, sans-serif;
+    color: #547d9b;
+    line-height: 1.6;
+}
+
+/* ✧ MENÚ SUPERIOR ✧ */
+
+header {
+    background-color: #ffffff;
+    padding: 14px 20px;
+    box-shadow: 0 2px 12px #00000010;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 14px;
+    font-weight: bold;
+    color: #648ba7;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #718ba5;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #427da4;
+}
+
+/* ✧ PORTADA ✧ */
+
+.hero {
+    background-color: #edf6fc;
+    min-height: 326px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.tag {
+    font-size: 14px;
+    font-weight: bold;
+    color: #7ca3c0;
+    margin-bottom: 16px;
+}
+
+.hero h1 {
+    font-size: 30px;
+    font-weight: 500;
+    color: #38546e;
+    margin-bottom: 15px;
+}
+
+.descripcion {
+    font-size: 18px;
+    color: #718ba5;
+    margin-bottom: 18px;
+}
+
+/* ✧ BOTÓN PRINCIPAL ✧ */
+
+.boton {
+    background-color: #dceffa;
+    color: #42627e;
+    padding: 12px 31px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.boton:hover {
+    background-color: #c6e4f5;
+    transform: translateY(-3px);
+}
+
+/* ✧ PERSONAJES ✧ */
+
+.personajes {
+    background-color: #f7faff;
+    padding: 25px 24px 35px;
+}
+
+.personajes h2 {
+    text-align: center;
+    font-size: 24px;
+    font-weight: 600;
+    color: #547d9b;
+    margin-bottom: 18px;
+}
+
+.contenedor-tarjetas {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+}
+
+/* ✧ TARJETAS ✧ */
+
+.tarjeta {
+    background-color: #ffffff;
+    border: 1px solid #d9e8f4;
+    border-radius: 18px;
+    min-height: 142px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 18px;
+    transition: 0.3s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px #b8dff250;
+}
+
+/* ✧ ICONOS ✧ */
+
+.icono {
+    width: 68px;
+    height: 68px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 27px;
+    margin-bottom: 12px;
+    color: #7fa4bf;
+}
+
+.jim {
+    background-color: #eaf5fc;
+}
+
+.claire {
+    background-color: #f0edfa;
+}
+
+.toby {
+    background-color: #e8f7f5;
+}
+
+.tarjeta h3 {
+    font-size: 17px;
+    font-weight: 600;
+    color: #547d9b;
+}
+
+/* ✧ IMÁGENES ✧ */
+
+.foto-personaje {
+    width: 100%;
+    max-width: 220px;
+    height: 250px;
+    object-fit: contain;
+    margin-top: 20px;
+    border-radius: 15px;
+    transition: transform 0.3s ease;
+}
+
+.foto-personaje:hover {
+    transform: scale(1.05);
+}
+
+/* ✧ HISTORIA ✧ */
+
+.historia {
+    background-color: #edf6fc;
+    padding: 80px 25px;
+    text-align: center;
+}
+
+.historia h2 {
+    font-size: 25px;
+    margin-bottom: 25px;
+    color: #547d9b;
+}
+
+.historia p {
+    max-width: 650px;
+    margin: auto;
+    font-size: 16px;
+    color: #718ba5;
+    line-height: 2;
+}
+
+/* ✧ PIE DE PÁGINA ✧ */
+
+footer {
+    background-color: #ffffff;
+    text-align: center;
+    padding: 25px;
+    color: #718ba5;
+    font-size: 13px;
+}
+
+/* ✧ ESTRELLAS FLOTANTES ✧ */
+
+.estrellas {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 5;
+}
+
+.estrellas span {
+    position: absolute;
+    bottom: -40px;
+    color: #9fc9e3;
+    font-size: 22px;
+    opacity: 0;
+    animation: flotar 14s linear infinite;
+}
+
+.estrellas span:nth-child(1) {
+    left: 10%;
+    animation-delay: 0s;
+}
+
+.estrellas span:nth-child(2) {
+    left: 25%;
+    animation-delay: 3s;
+}
+
+.estrellas span:nth-child(3) {
+    left: 40%;
+    animation-delay: 6s;
+}
+
+.estrellas span:nth-child(4) {
+    left: 60%;
+    animation-delay: 2s;
+}
+
+.estrellas span:nth-child(5) {
+    left: 75%;
+    animation-delay: 5s;
+}
+
+.estrellas span:nth-child(6) {
+    left: 90%;
+    animation-delay: 8s;
+}
+
+@keyframes flotar {
+    0% {
+        transform: translateY(0);
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 0.5;
+    }
+
+    80% {
+        opacity: 0.5;
+    }
+
+    100% {
+        transform: translateY(-110vh);
+        opacity: 0;
+    }
+}
+
+/* ✧ BOTÓN DE MÚSICA ✧ */
+
+#boton-musica {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 12px 22px;
+    background-color: #dceffa;
+    color: #42627e;
+    border: 1px solid #c5deed;
+    border-radius: 50px;
+    font-size: 13px;
+    cursor: pointer;
+    box-shadow: 0 4px 15px #b8dff250;
+    transition: 0.3s;
+    z-index: 10;
+}
+
+#boton-musica:hover {
+    background-color: #c6e4f5;
+    transform: translateY(-3px);
+}
+
+/* ✧ CELULARES ✧ */
+
+@media (max-width: 650px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .hero {
+        padding: 65px 15px;
+    }
+
+    .hero h1 {
+        font-size: 25px;
+    }
+
+    .descripcion {
+        font-size: 15px;
+    }
+
+    .contenedor-tarjetas {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .personajes {
+        padding: 35px 20px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    * {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+
+/* ✧ DESCRIPCIONES DE PERSONAJES ✧ */
+
+.tarjeta {
+    cursor: pointer;
+}
+
+.info-personaje {
+    background-color: #edf6fc;
+    color: #547d9b;
+    font-size: 14px;
+    line-height: 1.8;
+    text-align: center;
+    padding: 18px;
+    margin-top: 20px;
+    border-radius: 15px;
+    border: 1px solid #d9e8f4;
+    animation: aparecerInfo 0.4s ease;
+}
+
+@keyframes aparecerInfo {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+
+/* ✧ CURIOSIDADES MÁGICAS ✧ */
+
+.curiosidades {
+    background-color: #f7faff;
+    text-align: center;
+    padding: 60px 25px;
+}
+
+.curiosidades h2 {
+    color: #547d9b;
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+#dato-curioso {
+    background-color: white;
+    color: #718ba5;
+    border: 1px solid #d9e8f4;
+    border-radius: 20px;
+    padding: 30px;
+    max-width: 500px;
+    margin: 0 auto 25px;
+    min-height: 100px;
+    box-shadow: 0 5px 20px #b8dff230;
+}
+
+.boton-curiosidad {
+    background-color: #dceffa;
+    color: #42627e;
+    border: none;
+    border-radius: 50px;
+    padding: 15px 25px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.boton-curiosidad:hover {
+    background-color: #c6e4f5;
+    transform: translateY(-4px);
+    box-shadow: 0 5px 20px #b8dff280;
+}
+
+
+
+
+/* ✧ CURIOSIDADES MÁGICAS ✧ */
+
+.curiosidades {
+    background-color: #f7faff;
+    text-align: center;
+    padding: 60px 25px;
+}
+
+.curiosidades h2 {
+    color: #547d9b;
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+#dato-curioso {
+    background-color: white;
+    color: #718ba5;
+    border: 1px solid #d9e8f4;
+    border-radius: 20px;
+    padding: 30px;
+    max-width: 500px;
+    margin: 0 auto 25px;
+    min-height: 100px;
+    box-shadow: 0 5px 20px #b8dff230;
+}
+
+.boton-curiosidad {
+    background-color: #dceffa;
+    color: #42627e;
+    border: none;
+    border-radius: 50px;
+    padding: 15px 25px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.boton-curiosidad:hover {
+    background-color: #c6e4f5;
+    transform: translateY(-4px);
+    box-shadow: 0 5px 20px #b8dff280;
+}
+
+
+
+/* ✧ BOTÓN DE MODO OSCURO ✧ */
+
+#boton-tema {
+    position: fixed;
+    bottom: 75px;
+    right: 20px;
+    background-color: #dceffa;
+    color: #42627e;
+    border: 1px solid #c5deed;
+    border-radius: 50px;
+    padding: 12px 22px;
+    cursor: pointer;
+    transition: 0.3s;
+    z-index: 100;
+}
+
+#boton-tema:hover {
+    transform: translateY(-3px);
+}
+
+/* ✧ MODO OSCURO CELESTIAL ✧ */
+
+body.modo-oscuro {
+    background-color: #101b30;
+    color: #d5e8ff;
+}
+
+.modo-oscuro header,
+.modo-oscuro footer {
+    background-color: #15233d;
+}
+
+.modo-oscuro .hero,
+.modo-oscuro .historia {
+    background-color: #1b2d4a;
+}
+
+.modo-oscuro .personajes,
+.modo-oscuro .curiosidades {
+    background-color: #101b30;
+}
+
+.modo-oscuro .tarjeta,
+.modo-oscuro #dato-curioso,
+.modo-oscuro .info-personaje {
+    background-color: #1b2d4a;
+    border-color: #385477;
+    color: #d5e8ff;
+}
+
+.modo-oscuro h1,
+.modo-oscuro h2,
+.modo-oscuro h3,
+.modo-oscuro p,
+.modo-oscuro .logo,
+.modo-oscuro nav a {
+    color: #d5e8ff;
+}
+
+.modo-oscuro .icono {
+    background-color: #304869;
+    color: #c4e1ff;
+}
+
+.modo-oscuro .boton,
+.modo-oscuro .boton-curiosidad,
+.modo-oscuro #boton-musica,
+.modo-oscuro #boton-tema {
+    background-color: #304869;
+    color: #d5e8ff;
+    border-color: #496789;
+}
+
+.modo-oscuro .estrellas span {
+    color: #d5e8ff;
+    text-shadow: 0 0 15px #8ac7ff;
+}
+
+
+
+/* ✧ PANTALLA DE BIENVENIDA ✧ */
+
+#bienvenida-arcadia {
+    position: fixed;
+    inset: 0;
+    background: linear-gradient(135deg, #101b30, #29496b);
+    color: #d5e8ff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    z-index: 9999;
+    pointer-events: none;
+    animation: despedirBienvenida 0.8s ease 3s forwards;
+}
+
+#bienvenida-arcadia h1 {
+    font-size: 35px;
+    font-weight: 400;
+    letter-spacing: 4px;
+    margin: 20px;
+}
+
+#bienvenida-arcadia p {
+    font-size: 15px;
+    letter-spacing: 2px;
+    color: #a8cce8;
+}
+
+.bienvenida-estrella {
+    font-size: 75px;
+    color: #d5e8ff;
+    text-shadow: 0 0 35px #8ac7ff;
+    animation: brilloBienvenida 1.5s infinite alternate;
+}
+
+.bienvenida-barra {
+    width: 0;
+    height: 3px;
+    background-color: #a8d8ff;
+    border-radius: 20px;
+    margin-top: 35px;
+    box-shadow: 0 0 15px #8ac7ff;
+    animation: cargarBienvenida 3s linear forwards;
+}
+
+@keyframes brilloBienvenida {
+    from {
+        transform: scale(0.9);
+        opacity: 0.5;
+    }
+
+    to {
+        transform: scale(1.1);
+        opacity: 1;
+    }
+}
+
+@keyframes cargarBienvenida {
+    from {
+        width: 0;
+    }
+
+    to {
+        width: 180px;
+    }
+}
+
+@keyframes despedirBienvenida {
+    to {
+        opacity: 0;
+        visibility: hidden;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #bienvenida-arcadia {
+        display: none;
+    }
+}
